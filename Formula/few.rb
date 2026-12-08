@@ -4,7 +4,6 @@
 class Few < Formula
   desc "Omnivorous terminal reader and pager"
   homepage "https://github.com/yaroslav/few"
-  version "0.1.1"
   license "MIT"
 
   on_macos do
